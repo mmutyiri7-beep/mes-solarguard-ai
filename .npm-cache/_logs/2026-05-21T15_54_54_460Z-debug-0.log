@@ -1,0 +1,65 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Masimba Mutyiri\Documents\Codex\2026-05-21\1-updated-codex-prompt-copy-this-2\.npmrc
+5 silly config load:file:C:\Users\Masimba Mutyiri\.npmrc
+6 silly config load:file:C:\Users\Masimba Mutyiri\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache" "--prefer-offline"
+9 verbose logfile logs-max:10 dir:C:\Users\Masimba Mutyiri\Documents\Codex\2026-05-21\1-updated-codex-prompt-copy-this-2\.npm-cache\_logs\2026-05-21T15_54_54_460Z-
+10 verbose logfile C:\Users\Masimba Mutyiri\Documents\Codex\2026-05-21\1-updated-codex-prompt-copy-this-2\.npm-cache\_logs\2026-05-21T15_54_54_460Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly idealTree buildDeps
+14 silly fetch manifest next@^15.0.0
+15 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/next 647ms (cache stale)
+17 silly packumentCache full:https://registry.npmjs.org/next set size:30460597 disposed:false
+18 silly fetch manifest @opentelemetry/api@^1.1.0
+19 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@opentelemetry%2fapi 65ms (cache stale)
+21 silly packumentCache full:https://registry.npmjs.org/@opentelemetry%2fapi set size:272967 disposed:false
+22 silly fetch manifest @playwright/test@^1.51.1
+23 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@playwright%2ftest 289ms (cache stale)
+25 silly packumentCache full:https://registry.npmjs.org/@playwright%2ftest set size:9137465 disposed:false
+26 silly fetch manifest babel-plugin-react-compiler@*
+27 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/babel-plugin-react-compiler 292ms (cache stale)
+29 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler set size:1356999 disposed:false
+30 silly fetch manifest react@^19.0.0
+31 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/react 151ms (cache stale)
+33 silly packumentCache full:https://registry.npmjs.org/react set size:6650647 disposed:false
+34 silly fetch manifest react-dom@^19.0.0
+35 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/react-dom 149ms (cache stale)
+37 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8868827 disposed:false
+38 silly fetch manifest sass@^1.3.0
+39 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/sass 72ms (cache stale)
+41 silly packumentCache full:https://registry.npmjs.org/sass set size:726244 disposed:false
+42 silly fetch manifest typescript@^5.7.0
+43 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+44 http fetch GET https://registry.npmjs.org/typescript attempt 1 failed with EACCES
+45 http fetch GET https://registry.npmjs.org/typescript attempt 2 failed with EACCES
+46 http fetch GET https://registry.npmjs.org/typescript attempt 3 failed with EACCES
+47 silly placeDep ROOT next@15.5.18 REPLACE for: mes-solarguard-ai@0.1.0 want: ^15.0.0
+48 silly placeDep ROOT typescript@ OK for: mes-solarguard-ai@0.1.0 want: ^5.7.0
+49 silly fetch manifest styled-jsx@5.1.6
+50 silly packumentCache full:https://registry.npmjs.org/styled-jsx cache-miss
+51 silly fetch manifest sharp@^0.34.3
+52 silly packumentCache full:https://registry.npmjs.org/sharp cache-miss
+53 silly fetch manifest @next/swc-darwin-x64@15.5.18
+54 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+55 http fetch GET https://registry.npmjs.org/styled-jsx attempt 1 failed with EACCES
+56 http fetch GET https://registry.npmjs.org/sharp attempt 1 failed with EACCES
+57 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 119ms (cache stale)
+58 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:5202534 disposed:false
+59 silly fetch manifest @next/swc-darwin-arm64@15.5.18
+60 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+61 http fetch GET https://registry.npmjs.org/@next%2fswc-darwin-arm64 attempt 1 failed with EACCES
+62 http fetch GET https://registry.npmjs.org/styled-jsx attempt 2 failed with EACCES
+63 http fetch GET https://registry.npmjs.org/sharp attempt 2 failed with EACCES
+64 http fetch GET https://registry.npmjs.org/@next%2fswc-darwin-arm64 attempt 2 failed with EACCES
